@@ -1,9 +1,9 @@
 cask "spidey-buddy" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.4"
-  sha256 arm:   "835ae731ab04ca69709874bf3611c258814d3ee280c103ebd1443c0a8c7a3430",
-         intel: "06c61c3eb5fbf13e8befcd3b3791acdf10f097f07d44914b98e988364c80bead"
+  version "0.2.5"
+  sha256 arm:   "e6a941f429e1e1df1a016f6724d5a7327770cc69d281d604d9ea4d96bcb4f842",
+         intel: "01b2a387f50dd92170aa5ab9b205a3151814d372e158c636223ae5a04a074b4b"
 
   url "https://github.com/iapetus19/spidey-buddy/releases/download/v#{version}/Spidey-Buddy-#{version}-#{arch}.dmg"
   name "Spidey Buddy"
